@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sammunat-landing-page/static/css/main.dfe96eba.css",
+    "main.js": "/sammunat-landing-page/static/js/main.b79e4a13.js",
+    "static/js/453.7b6f6d54.chunk.js": "/sammunat-landing-page/static/js/453.7b6f6d54.chunk.js",
+    "index.html": "/sammunat-landing-page/index.html",
+    "main.dfe96eba.css.map": "/sammunat-landing-page/static/css/main.dfe96eba.css.map",
+    "main.b79e4a13.js.map": "/sammunat-landing-page/static/js/main.b79e4a13.js.map",
+    "453.7b6f6d54.chunk.js.map": "/sammunat-landing-page/static/js/453.7b6f6d54.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dfe96eba.css",
+    "static/js/main.b79e4a13.js"
+  ]
+}
